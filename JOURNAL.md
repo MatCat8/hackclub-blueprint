@@ -6,3 +6,8 @@
   ==================================================================
 -->
 
+## 10/20/2025 - i have been designing how my endo will look  
+
+i have been designing how my endo will look and once i am done, i will create divits and holes for wiring and other components. i will polish the design later and add joints![Screenshot 2025-10-20 210050.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MzkwNSwicHVyIjoiYmxvYl9pZCJ9fQ==--962b61dd09bcbff4b06beb1bc9d335b30313abd7/Screenshot%202025-10-20%20210050.png)
+  
+
